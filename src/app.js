@@ -1,6 +1,6 @@
-const express = require('express');
-const cors = require('cors');
-const productRoutes = require('./routes/product');
+import express from 'express';
+import cors from 'cors';
+import productRoutes from './routes/product.js';
 
 const app = express();
 
@@ -16,4 +16,4 @@ app.get('/health', (req, res) => {
   res.json({ status: 'ok' });
 });
 
-module.exports = app;
+export default app;

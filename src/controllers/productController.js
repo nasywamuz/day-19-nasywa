@@ -22,4 +22,4 @@ const getProductById = (req, res) => {
   res.json({ success: true, data: product });
 };
 
-module.exports = { getAllProducts, getProductById, products };
+export { getAllProducts, getProductById, products };

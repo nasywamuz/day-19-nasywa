@@ -1,6 +1,6 @@
-const { describe, it, expect, beforeAll, afterAll } = require('bun:test');
-const app = require('../src/app');
-const { products } = require('../src/controllers/productController');
+import { describe, it, expect, beforeAll, afterAll } from 'bun:test';
+import app from '../src/app.js';
+import { products } from '../src/controllers/productController.js';
 
 let server;
 const BASE_URL = 'http://localhost:3002';

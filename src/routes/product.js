@@ -1,9 +1,9 @@
-const express = require('express');
-const { getAllProducts, getProductById } = require('../controllers/productController');
+import express from 'express';
+import { getAllProducts, getProductById } from '../controllers/productController.js';
 
 const router = express.Router();
 
 router.get('/', getAllProducts);
 router.get('/:id', getProductById);
 
-module.exports = router;
+export default router;
